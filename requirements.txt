@@ -1,0 +1,5 @@
+mido
+python-rtmidi
+# pyyaml removed: project now uses JSON config only
+# use pyartnet (available on PyPI)
+pyartnet

@@ -1,0 +1,30 @@
+{
+  "dot2_ip": "192.168.1.100",
+  "mappings": [
+  { "type": "fader", "cc_msb": 1, "cc_lsb": 33, "address": 1 },
+  { "type": "fader", "cc_msb": 2, "cc_lsb": 34, "address": 2 },
+  { "type": "fader", "cc_msb": 3, "cc_lsb": 35, "address": 3 },
+  { "type": "fader", "cc_msb": 4, "cc_lsb": 36, "address": 4 },
+  { "type": "fader", "cc_msb": 5, "cc_lsb": 37, "address": 5 },
+  { "type": "fader", "cc_msb": 6, "cc_lsb": 38, "address": 6 },
+  { "type": "fader", "cc_msb": 7, "cc_lsb": 39, "address": 7 },
+  { "type": "fader", "cc_msb": 8, "cc_lsb": 40, "address": 8 },
+  { "type": "fader", "cc_msb": 9, "cc_lsb": 41, "address": 9 },
+  { "type": "fader", "cc_msb": 10, "cc_lsb": 42, "address": 10 },
+  { "type": "fader", "cc_msb": 11, "cc_lsb": 43, "address": 11 },
+  { "type": "fader", "cc_msb": 12, "cc_lsb": 44, "address": 12 },
+  { "type": "fader", "cc_msb": 13, "cc_lsb": 45, "address": 13 },
+  { "type": "fader", "cc_msb": 14, "cc_lsb": 46, "address": 14 },
+  { "type": "fader", "cc_msb": 15, "cc_lsb": 47, "address": 15 },
+  { "type": "fader", "cc_msb": 16, "cc_lsb": 48, "address": 16 },
+
+    { "type": "switch", "cc": 20, "address": 101 },
+    { "type": "switch", "cc": 21, "address": 102 },
+    { "type": "switch", "cc": 22, "address": 103 },
+    { "type": "switch", "cc": 23, "address": 104 },
+    { "type": "switch", "cc": 24, "address": 105 },
+    { "type": "switch", "cc": 25, "address": 106 },
+    { "type": "switch", "cc": 26, "address": 107 },
+    { "type": "switch", "cc": 27, "address": 108 }
+  ]
+}
